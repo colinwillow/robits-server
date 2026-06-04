@@ -1,0 +1,10 @@
+{
+  "name": "robot-wars-server",
+  "version": "1.0.0",
+  "description": "Room-relay multiplayer server for Robot Wars",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" },
+  "engines": { "node": ">=18" }
+}
